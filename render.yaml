@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: saleslens
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: ./render-build.sh
+    startCommand: uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /ready
+    envVars:
+      - key: PYTHONPATH
+        value: backend
+      - key: APP_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB
+        value: sales_lens
+      - key: JWT_SECRET
+        generateValue: true
+      - key: UPLOAD_DIR
+        value: /tmp/uploads
+      - key: CORS_ORIGINS
+        value: https://sales-reportingplatform.onrender.com,https://*.onrender.com

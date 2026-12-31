@@ -1,0 +1,69 @@
+<svg width="960" height="56" viewBox="0 0 960 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated overview headline">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a7b54"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+
+    <clipPath id="type-clip-1">
+      <rect x="0" y="0" height="56" width="0">
+        <animate attributeName="width"
+          values="0;740;740;0;0;0;0;0;0"
+          keyTimes="0;0.14;0.28;0.33;0.34;0.66;0.67;0.99;1"
+          dur="12s"
+          repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="type-clip-2">
+      <rect x="0" y="0" height="56" width="0">
+        <animate attributeName="width"
+          values="0;0;0;0;780;780;0;0;0"
+          keyTimes="0;0.33;0.34;0.35;0.48;0.61;0.66;0.99;1"
+          dur="12s"
+          repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="type-clip-3">
+      <rect x="0" y="0" height="56" width="0">
+        <animate attributeName="width"
+          values="0;0;0;0;0;0;760;760;0"
+          keyTimes="0;0.33;0.65;0.66;0.67;0.68;0.81;0.95;1"
+          dur="12s"
+          repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <style>
+      .line-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 23px;
+        font-weight: 700;
+        letter-spacing: -0.3px;
+        fill: url(#accent);
+      }
+      .prefix {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 21px;
+        font-weight: 700;
+        fill: #1a7b54;
+      }
+    </style>
+  </defs>
+
+  <text x="10" y="36" class="prefix">▸</text>
+
+  <g transform="translate(36, 0)">
+    <g clip-path="url(#type-clip-1)">
+      <text x="0" y="36" class="line-text">Multi-tenant sales analytics with strict org isolation.</text>
+    </g>
+    <g clip-path="url(#type-clip-2)">
+      <text x="0" y="36" class="line-text">Resilient async CSV ingestion with row-level auditing.</text>
+    </g>
+    <g clip-path="url(#type-clip-3)">
+      <text x="0" y="36" class="line-text">Real-time KPIs, trends, RBAC &amp; instant CSV exports.</text>
+    </g>
+  </g>
+</svg>

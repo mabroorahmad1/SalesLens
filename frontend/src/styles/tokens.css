@@ -1,0 +1,81 @@
+/* Sales Lense Design Tokens — Preserving Inter + Google Sans typography with unified Deep Emerald & Slate */
+:root {
+  /* Canvas & Surfaces */
+  --canvas-bg: #f8fafc;
+  --surface-primary: #ffffff;
+  --surface-card: #ffffff;
+  --surface-muted: #f8fafc;
+  --surface-subtle: #f1f5f9;
+
+  /* Hairline Borders */
+  --border-subtle: #f1f5f9;
+  --border-default: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Typography / Ink — Tinted Slate 900 */
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-subtle: #94a3b8;
+
+  /* Primary Brand: Deep Emerald #1a7b54 */
+  --primary: #1a7b54;
+  --primary-hover: #156746;
+  --primary-active: #0f5136;
+  --primary-wash: #ecfdf5;
+  --primary-border: #a7f3d0;
+
+  /* Status Colors */
+  --status-active-text: #1a7b54;
+  --status-active-bg: #ecfdf5;
+  --status-active-border: #a7f3d0;
+
+  --status-inactive-text: #b91c1c;
+  --status-inactive-bg: #fef2f2;
+  --status-inactive-border: #fca5a5;
+
+  --status-pending-text: #b45309;
+  --status-pending-bg: #fffbeb;
+  --status-pending-border: #fde68a;
+
+  /* Exactly 3 Fonts in Use Across Sales Lense */
+  /* 1. Inter: Headings and titles */
+  --font-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* 2. Google Sans: Body, descriptions, labels, and numbers/financial totals */
+  --font-body: "Google Sans", "Google Sans Text", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* 3. Calibri: Keys, captions, product SKUs, natural keys ("ORD-2026-5008|2"), IDs, and numeral metadata */
+  --font-calibri: "Calibri", "Calibri Regular", "Carlito", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-caption: var(--font-calibri);
+  --font-sku: var(--font-calibri);
+
+  /* Auth Screen Tokens */
+  --auth-bg: #ffffff;
+  --auth-side-bg: #1a7b54;
+  --auth-input-bg: #ffffff;
+  --auth-btn-primary: #1a7b54;
+  --auth-btn-hover: #156746;
+  --auth-headline: #0f172a;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

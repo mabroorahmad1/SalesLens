@@ -1,0 +1,43 @@
+<svg width="1200" height="28" viewBox="0 0 1200 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated section separator">
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a7b54" stop-opacity="0.0"/>
+      <stop offset="20%" stop-color="#1a7b54" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.45"/>
+      <stop offset="80%" stop-color="#1a7b54" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1a7b54" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="pulse-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse-beam-rev" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a7b54" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6ee7b7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1a7b54" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base hairline track -->
+  <line x1="0" y1="14" x2="1200" y2="14" stroke="url(#rail)" stroke-width="1.5"/>
+
+  <!-- Traveling emerald pulse left to right -->
+  <rect x="-240" y="12.5" width="240" height="3" rx="1.5" fill="url(#pulse-beam)">
+    <animate attributeName="x" values="-240;1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Subtle counter-traveling pulse right to left -->
+  <rect x="1200" y="13" width="160" height="2" rx="1" fill="url(#pulse-beam-rev)">
+    <animate attributeName="x" values="1200;-160" dur="4.8s" begin="1.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center pulsing diamond emblem -->
+  <g transform="translate(600, 14)">
+    <circle r="9" fill="#10b981" fill-opacity="0.12">
+      <animate attributeName="r" values="6;12;6" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-4.5" y="-4.5" width="9" height="9" rx="1.5" transform="rotate(45)" fill="#1a7b54" stroke="#6ee7b7" stroke-width="1"/>
+  </g>
+</svg>
